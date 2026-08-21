@@ -31,3 +31,5 @@ FSM-based control logic (IDLE → AUTH → VOTE → SECURE STORE → RESULTS)
  Debounced tactile switch input for reliable candidate selection
 Full audit trail, cross-verifiable against authenticated voter count
 Built during my Embedded Systems Internship at @Codec Technologies.
+
+
